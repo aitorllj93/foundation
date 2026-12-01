@@ -99,6 +99,31 @@ x-terminus-form:
       - file.name
     - type: form
       name: Properties
+      layout:
+        type: Group
+        elements:
+          - type: HorizontalLayout
+            elements:
+              - type: Control
+                scope: "#/properties/name"
+              - type: Control
+                scope: "#/properties/alternateName"
+          - type: Control
+            scope: "#/properties/description"
+            options:
+              multi: true
+          - type: HorizontalLayout
+            elements:
+              - type: Control
+                scope: "#/properties/identifier"
+              - type: Control
+                scope: "#/properties/sameAs"
+          - type: Control
+            scope: "#/properties/generator"
+          - type: Control
+            scope: "#/properties/url"
+          - type: Control
+            scope: "#/properties/about"
 ---
 
 Thing > CreativeWork > AnnotationSet
