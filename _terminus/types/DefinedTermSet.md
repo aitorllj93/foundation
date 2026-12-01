@@ -58,6 +58,36 @@ schema:
         type: string
     required:
       - "@type"
+x-terminus-form:
+  properties:
+    file.name:
+      displayName: Name
+    termCode:
+      displayName: Code
+    description:
+      displayName: Description
+  views:
+    - type: table
+      name: Terms
+      accent: mauve
+      icon: "carbon:term"
+      rowIcon: "carbon:term"
+      filters:
+        and:
+          - 'inDefinedTermSet == this.file.name'
+      order:
+      - file.name
+      - termCode
+      - description
+    - type: form
+      name: Properties
+      layout:
+        type: VerticalLayout
+        elements:
+          - type: Control
+            scope: "#/properties/identifier"
+          - type: Control
+            scope: "#/properties/inLanguage"
 ---
 A Schema.org Type
 

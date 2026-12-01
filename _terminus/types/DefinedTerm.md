@@ -69,11 +69,41 @@ schema:
       url:
         description: URL of the item.
         type: string
-      version:
-        description: The version of the CreativeWork embodied by a specified resource.
-        type: string
     required:
       - "@type"
+x-terminus-form:
+  views:
+    - type: form
+      name: Properties
+      layout:
+        type: Group
+        elements:
+          - type: HorizontalLayout
+            elements:
+              - type: Control
+                scope: "#/properties/name"
+              - type: Control
+                scope: "#/properties/alternateName"
+          - type: Control
+            scope: "#/properties/description"
+            options:
+              multi: true
+          - type: HorizontalLayout
+            elements:
+              - type: Control
+                scope: "#/properties/termCode"
+              - type: Control
+                scope: "#/properties/inDefinedTermSet"
+          - type: HorizontalLayout
+            elements:
+              - type: Control
+                scope: "#/properties/identifier"
+              - type: Control
+                scope: "#/properties/sameAs"
+          - type: Control
+            scope: "#/properties/url"
+          - type: Control
+            scope: "#/properties/about"
 ---
 A Schema.org Type
 
