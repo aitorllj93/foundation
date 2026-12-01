@@ -59,6 +59,55 @@ schema:
         type: string
     required:
       - "@type"
+x-terminus-form:
+  properties:
+    file.name:
+      displayName: Name
+    episodeNumber:
+      displayName: Episode
+    termCode:
+      displayName: Code
+    alternateName:
+      displayName: Known as
+  views:
+    - type: table
+      name: Episodes
+      accent: mauve
+      icon: "lucide:numbers"
+      rowIcon: "joystick"
+      filters:
+        and:
+          - 'partOfSeries == this.file.name'
+      order:
+      - file.name
+      - episodeNumber
+      - termCode
+      - alternateName
+    - type: form
+      name: Properties
+      layout:
+        type: Group
+        elements:
+          - type: HorizontalLayout
+            elements:
+              - type: Control
+                scope: "#/properties/name"
+              - type: Control
+                scope: "#/properties/alternateName"
+          - type: Control
+            scope: "#/properties/description"
+            options:
+              multi: true
+          - type: HorizontalLayout
+            elements:
+              - type: Control
+                scope: "#/properties/identifier"
+              - type: Control
+                scope: "#/properties/sameAs"
+          - type: Control
+            scope: "#/properties/url"
+          - type: Control
+            scope: "#/properties/about"
 ---
 A Schema.org Type
 
