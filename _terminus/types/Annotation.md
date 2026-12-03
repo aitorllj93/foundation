@@ -7,7 +7,7 @@ collection:
   display:
     icon: "reicon:text-highlight"
   "x-terminus":
-    accent: mauve
+    accent: blue
     categories: ["papers"]
 schema:
   dialect: json-schema-2020-12

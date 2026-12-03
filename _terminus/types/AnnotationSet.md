@@ -8,7 +8,7 @@ collection:
     icon: "iconoven:syntax-highlight"
     name_field: title
   "x-terminus":
-    accent: mauve
+    accent: blue
     categories: ["papers"]
 schema:
   dialect: json-schema-2020-12
