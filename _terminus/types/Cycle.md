@@ -5,7 +5,7 @@ version: 1
 description: A repeating sequence of a fixed number of units counted from an epoch, such as an eight-day market cycle or a four-year Olympiad.
 collection:
   display:
-    icon: "moon"
+    icon: "rotate-cw-clock"
   "x-terminus":
     accent: indigo
     categories: ["events"]
