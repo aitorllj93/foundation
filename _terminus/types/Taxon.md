@@ -19,11 +19,6 @@ schema:
           - type: string
           - type: array
             items: { type: string }
-      additionalType:
-        description: An additional type for the item, typically used for adding more specific types from external vocabularies in microdata syntax. This is a relationship between something and a class that the thing is in. Typically the value is a URI-identified RDF class, and in this case corresponds to the use of rdf:type in RDF. Text values can be used sparingly, for cases where useful information can be added without their being an appropriate schema to reference. In the case of text values, the class label should follow the schema.org style guide.
-        type: array
-        items:
-          type: string
       alternateName:
         description: An alias for the item.
         type: array
@@ -36,9 +31,6 @@ schema:
           type: string
       description:
         description: A description of the item.
-        type: string
-      disambiguatingDescription:
-        description: A sub property of description. A short description of the item used to disambiguate from other, similar items. Information from other properties (in particular, name) may be necessary for the description to be useful for disambiguation.
         type: string
       identifier:
         description: The identifier property represents any kind of identifier for any
@@ -73,6 +65,50 @@ schema:
         type: string
     required:
       - "@type"
+x-terminus-form:
+  properties:
+    file.name:
+      displayName: Name
+    termCode:
+      displayName: Code
+    description:
+      displayName: Description
+  views:
+    - type: form
+      name: Taxon
+      layout:
+        type: VerticalLayout
+        elements:
+          - type: HorizontalLayout
+            elements:
+              - type: Control
+                scope: "#/properties/name"
+              - type: Control
+                scope: "#/properties/alternateName"
+          - type: Control
+            scope: "#/properties/description"
+            options:
+              multi: true
+          - type: HorizontalLayout
+            elements:
+              - type: Control
+                scope: "#/properties/parentTaxon"
+              - type: Control
+                scope: "#/properties/taxonRank"
+          - type: Control
+            scope: "#/properties/sameAs"
+    - type: table
+      name: Descendants
+      accent: rose
+      icon: "streamline-cyber:gorilla"
+      rowIcon: "streamline-cyber:gorilla"
+      filters:
+        and:
+          - 'parentTaxon == this.file.name'
+      order:
+      - file.name
+      - termCode
+      - description
 ---
 A Schema.org Type
 
