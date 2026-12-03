@@ -8,6 +8,7 @@ collection:
     icon: "coolicons:quote-left-fill-round"
   "x-terminus":
     accent: blue
+    categories: ["papers"]
 schema:
   dialect: json-schema-2020-12
   value:

@@ -8,6 +8,7 @@ collection:
     icon: "lucide:palette"
   "x-terminus":
     accent: mauve
+    categories: ["core"]
 schema:
   dialect: json-schema-2020-12
   value:

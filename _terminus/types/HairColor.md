@@ -10,7 +10,8 @@ collection:
     icon: mingcute:hair-2-fill
     color_field: value
   x-terminus:
-    accent: mauve
+    accent: rose
+    categories: ["biology"]
 schema:
   dialect: json-schema-2020-12
   value:

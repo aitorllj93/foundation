@@ -8,6 +8,7 @@ collection:
     icon: "iconoven:place-of-worship"
   "x-terminus":
     accent: lime
+    categories: ["places"]
 schema:
   dialect: json-schema-2020-12
   value:

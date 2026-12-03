@@ -13,6 +13,7 @@ collection:
     icon: "lucide:library"
   "x-terminus":
     accent: purple
+    categories: ["creative-works"]
 schema:
   dialect: json-schema-2020-12
   value:

@@ -10,7 +10,8 @@ collection:
     icon: mingcute:hair-2-line
     color_field: value
   x-terminus:
-    accent: mauve
+    accent: teal
+    categories: ["products"]
 schema:
   dialect: json-schema-2020-12
   value:

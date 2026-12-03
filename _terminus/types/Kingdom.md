@@ -8,6 +8,7 @@ collection:
     icon: "pepicons-pencil:crown"
   "x-terminus":
     accent: amber
+    categories: ["actors"]
 schema:
   dialect: json-schema-2020-12
   value:

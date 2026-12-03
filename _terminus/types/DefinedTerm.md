@@ -13,6 +13,7 @@ collection:
     icon: "carbon:term"
   "x-terminus":
     accent: mauve
+    categories: ["core"]
 schema:
   dialect: json-schema-2020-12
   value:

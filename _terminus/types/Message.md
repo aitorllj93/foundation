@@ -8,6 +8,7 @@ collection:
     icon: "ant-design:message-outlined"
   "x-terminus":
     accent: indigo
+    categories: ["messages"]
 schema:
   dialect: json-schema-2020-12
   value:

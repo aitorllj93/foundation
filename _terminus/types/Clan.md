@@ -7,7 +7,8 @@ collection:
   display:
     icon: "mdi:family-tree"
   "x-terminus":
-    accent: rose
+    accent: amber
+    categories: ["actors"]
 schema:
   dialect: json-schema-2020-12
   value:

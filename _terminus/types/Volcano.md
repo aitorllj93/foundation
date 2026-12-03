@@ -8,6 +8,7 @@ collection:
     icon: "iconoven:volcano"
   "x-terminus":
     accent: lime
+    categories: ["places"]
 schema:
   dialect: json-schema-2020-12
   value:

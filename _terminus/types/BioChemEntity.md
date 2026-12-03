@@ -8,6 +8,7 @@ collection:
     icon: "lucide:dna"
   "x-terminus":
     accent: rose
+    categories: ["biology"]
 schema:
   dialect: json-schema-2020-12
   value:

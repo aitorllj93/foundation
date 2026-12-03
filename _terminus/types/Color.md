@@ -2,12 +2,13 @@
 kind: mdbase.type
 name: Color
 version: 1
-description: A color
+description: A color.
 collection:
   display:
     icon: "lucide:paintbrush"
   "x-terminus":
     accent: mauve
+    categories: ["core"]
 schema:
   dialect: json-schema-2020-12
   value:

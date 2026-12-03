@@ -8,6 +8,7 @@ collection:
     icon: "fluent:building-government-16-regular"
   "x-terminus":
     accent: amber
+    categories: ["actors"]
 schema:
   dialect: json-schema-2020-12
   value:

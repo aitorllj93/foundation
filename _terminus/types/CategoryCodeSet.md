@@ -8,6 +8,7 @@ collection:
     icon: "lucide:tags"
   "x-terminus":
     accent: teal
+    categories: ["products"]
 schema:
   dialect: json-schema-2020-12
   value:

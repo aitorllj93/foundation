@@ -8,6 +8,7 @@ collection:
     icon: "carbon:email"
   "x-terminus":
     accent: indigo
+    categories: ["messages"]
 schema:
   dialect: json-schema-2020-12
   value:

@@ -8,6 +8,7 @@ collection:
     icon: "reicon:text-highlight"
   "x-terminus":
     accent: mauve
+    categories: ["papers"]
 schema:
   dialect: json-schema-2020-12
   value:

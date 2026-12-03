@@ -8,6 +8,7 @@ collection:
     icon: "calendar-1"
   "x-terminus":
     accent: indigo
+    categories: ["events"]
 schema:
   dialect: json-schema-2020-12
   value:

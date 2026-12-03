@@ -8,6 +8,7 @@ collection:
     icon: "coolicons:fire-station"
   "x-terminus":
     accent: lime
+    categories: ["places"]
 schema:
   dialect: json-schema-2020-12
   value:

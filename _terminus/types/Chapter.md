@@ -8,6 +8,7 @@ collection:
     icon: "fluent:notebook-section-24-regular"
   "x-terminus":
     accent: purple
+    categories: ["creative-works"]
 schema:
   dialect: json-schema-2020-12
   value:
